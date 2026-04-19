@@ -66,7 +66,7 @@ cd ..
 
 ### 4. Configurar variables de entorno
 
-Crea un archivo `.env` en la raíz del proyecto (no se sube a GitHub):
+Crea un archivo `.env` en la raíz del proyecto:
 
 ```bash
 MONGODB_URI=mongodb+srv://tu-usuario:tu-contraseña@cluster0.xxxxx.mongodb.net/?appName=Cluster0
@@ -143,7 +143,7 @@ MERN-CSV MACOS/
 
 ## 🔐 Seguridad
 
-- ✅ Variables sensibles en `.env` (no se suben a GitHub)
+- ✅ Variables sensibles en `.env`
 - ✅ Contraseñas hasheadas con bcrypt
 - ✅ Autenticación con JWT
 - ✅ CORS configurado
@@ -225,9 +225,5 @@ Fabián Maquen
 
 ## 🤝 Contacto
 
-- GitHub: [@tu-usuario](https://github.com/tu-usuario)
+- GitHub: [@FabianMaquen]([https://github.com/tu-usuario](https://github.com/FabianMaquen))
 - Email: fab.maquen17@gmail.com
-
----
-
-⭐ Si te fue útil, ¡deja una estrella!
