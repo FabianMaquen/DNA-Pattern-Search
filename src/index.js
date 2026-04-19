@@ -1,5 +1,6 @@
 import app from './app.js';
 import { connectDB } from './db.js';
+import { PORT } from './config.js';
 import fs from 'fs';
 import path from 'path';
 
@@ -12,5 +13,5 @@ if (!fs.existsSync(uploadsDir)) {
 
 // Inicio del servidor: conectar DB y arrancar app
 connectDB();
-app.listen(4000);
-console.log('Server is running on http://localhost:4000');
+app.listen(PORT);
+console.log(`Server is running on http://localhost:${PORT}`);

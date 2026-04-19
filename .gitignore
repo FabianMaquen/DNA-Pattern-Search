@@ -20,3 +20,4 @@ yarn-error.log*
 
 # Ejecutables y Binarios (Opcional: Es buena práctica NO subir el .exe y compilarlo al bajar)
 src/bin/*.exe
+src/bin/motor_busqueda

@@ -28,7 +28,7 @@ export const uploadCsvController = async (req, res) => {
 
         // 2) Preparar llamada al ejecutable C++ (ruta absoluta)
         const filePath = path.resolve(req.file.path);
-        const exePath = path.join(__dirname, '../bin/motor_busqueda.exe');
+        const exePath = path.join(__dirname, '../bin/motor_busqueda');
 
         // allowOverlap viene como string desde el frontend, se pasa como esta
         const overlapArg = allowOverlap ? allowOverlap.toString() : "true";

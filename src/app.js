@@ -6,12 +6,13 @@ import cors from 'cors';
 import authRoutes from './routes/auth.routes.js';
 import taskRoutes from './routes/task.routes.js';
 import searchRoutes from './routes/search.routes.js';
+import { CORS_ORIGIN } from './config.js';
 
 const app = express();
 
 // App server: configura middlewares y monta rutas
 app.use(cors({
-    origin: 'http://localhost:5173',
+    origin: CORS_ORIGIN,
     credentials: true,
 }));
 app.use(morgan('dev')); // logs de peticiones
